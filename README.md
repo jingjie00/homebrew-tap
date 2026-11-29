@@ -3,7 +3,7 @@
 Message Viewer opens WhatsApp chat exports locally on your Mac. It requires Apple silicon and macOS 14 or later.
 
 ```sh
-brew install --cask jingjie00/tap/message-viewer
+brew install jingjie00/tap/message-viewer
 ```
 
 To upgrade, run `brew update` and `brew upgrade --cask message-viewer`.
